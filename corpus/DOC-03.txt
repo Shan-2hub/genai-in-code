@@ -1,0 +1,1 @@
+Invoices are issued on the first day of a billing cycle and are due within 15 calendar days. Overdue invoices may restrict new workspace creation after a reminder.
