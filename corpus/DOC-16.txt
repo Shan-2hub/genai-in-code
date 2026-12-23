@@ -1,0 +1,1 @@
+Integrations use scoped tokens. Administrators can revoke an integration token at any time.
