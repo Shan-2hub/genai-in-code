@@ -1,0 +1,3 @@
+# Execution trace notes
+
+The three JSON files in this directory are clearly marked summaries of local console results reported by the developer during project completion. They are not represented as raw model responses or full stdout logs. Rerun each stage to produce the detailed generated artifacts under outputs/ and traces/ locally. In particular, rerun repair.py to capture the current version's invalid-first-response demonstration.
