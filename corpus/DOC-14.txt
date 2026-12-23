@@ -1,0 +1,1 @@
+Comments support plain text and links. Authors can edit comments for 15 minutes after posting.
