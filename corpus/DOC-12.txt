@@ -1,0 +1,1 @@
+Inactive sessions expire after 12 hours. Users can revoke sessions from account security settings.
