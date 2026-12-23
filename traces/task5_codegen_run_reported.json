@@ -1,0 +1,16 @@
+{
+  "trace_type": "reported_console_execution_summary",
+  "source": "Developer-provided PowerShell output in the conversation",
+  "task": "Task 5 - Code generation and sandbox validation",
+  "reported_event": "python codegen_selfcheck.py",
+  "reported_result": {
+    "samples": 3,
+    "passed": 3,
+    "failed": 0,
+    "pytest_tests_per_sample": 1,
+    "pytest_version": "8.3.5",
+    "network_disabled": true
+  },
+  "status": "reported_pass",
+  "note": "This captures the final console summary reported by the developer. Full generated code and detailed stdout/stderr are produced locally by the runner."
+}
