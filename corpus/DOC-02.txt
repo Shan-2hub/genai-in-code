@@ -1,0 +1,1 @@
+Passwords require at least 12 characters. Multi-factor authentication is supported. Reset links expire after 30 minutes and are single-use.
