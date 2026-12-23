@@ -1,0 +1,9 @@
+{
+  "evidence_source": "developer-provided local PowerShell console output in conversation",
+  "structured_generation": {"reported_valid_outputs": 20, "status": "reported_pass"},
+  "repair_loop": {"reported_successful_generations": 30, "earlier_attempt_distribution": {"1": 30}, "status": "reported_pass_but_repair_event_trace_needs_rerun"},
+  "grounding": {"reported_grounded_notes": 30, "reported_citation_validation": "all_passed", "status": "reported_pass"},
+  "code_generation": {"samples": 3, "passed": 3, "failed": 0, "tests_per_sample": 1, "status": "reported_pass"},
+  "docker": {"pytest_version": "8.3.5", "network_disabled_version_check": true, "status": "reported_pass"},
+  "hallucination_measurement": {"claims_exported": 101, "labels_completed": false, "before_after_delta_available": false, "status": "pending_manual_evidence_review"}
+}
