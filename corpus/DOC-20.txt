@@ -1,0 +1,1 @@
+Deleted workspace data has a 30-day recovery period before permanent deletion, subject to legal retention.
