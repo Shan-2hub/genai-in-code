@@ -1,0 +1,1 @@
+Projects have a name, owner, status, and optional due date. Owners can archive projects; archived projects remain searchable.
