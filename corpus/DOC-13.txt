@@ -1,0 +1,1 @@
+Search matches project names and descriptions and returns only resources the user may access.
