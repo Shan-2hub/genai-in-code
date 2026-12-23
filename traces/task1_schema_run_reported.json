@@ -1,0 +1,11 @@
+{
+  "trace_type": "reported_console_execution_summary",
+  "source": "Developer-provided PowerShell output in the conversation",
+  "task": "Task 1 - Structured output",
+  "reported_event": "python schema_gen.py",
+  "reported_result": {
+    "schema_valid_notes": 20
+  },
+  "status": "reported_pass",
+  "note": "This is an evidence summary, not the original raw model outputs."
+}
