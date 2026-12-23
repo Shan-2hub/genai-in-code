@@ -1,0 +1,1 @@
+Audit events record actor, action, resource identifier, and timestamp. Workspace audit logs are retained for 365 days.
