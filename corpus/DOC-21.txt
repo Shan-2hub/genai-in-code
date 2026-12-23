@@ -1,0 +1,1 @@
+Purchase requests above a configured threshold require workspace administrator approval.
