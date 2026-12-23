@@ -1,0 +1,1 @@
+Workspaces contain multiple teams. Team administrators manage membership but cannot change billing.
