@@ -1,0 +1,1 @@
+Uploads are limited to 25 MB. PDF, TXT, CSV, and PNG are supported. Executable files are rejected.
