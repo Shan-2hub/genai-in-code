@@ -1,0 +1,1 @@
+Stock adjustments require a reason and authenticated user. Each adjustment creates an immutable ledger entry with timestamp and actor.
